@@ -1,16 +1,57 @@
-## Hi there 👋
 
-<!--
-**Endlad2/Endlad2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <picture>
+    <source
+      srcset="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=700&amp;size=34&amp;duration=1&amp;pause=100000&amp;color=E6EDF3&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=700&amp;height=60&amp;lines=Endlad%2C+ai-assisted+developer"
+      media="(prefers-color-scheme: dark)"
+    />
+    <source
+      srcset="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=700&amp;size=34&amp;duration=1&amp;pause=100000&amp;color=24292F&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=700&amp;height=60&amp;lines=Endlad%2C+ai-assisted+developer"
+      media="(prefers-color-scheme: light)"
+    />
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=700&amp;size=34&amp;duration=1&amp;pause=100000&amp;color=24292F&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=700&amp;height=60&amp;lines=Endlad%2C+ai-assisted+developer"
+      alt="amurcanov, ai-assisted developer"
+    />
+  </picture>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img
+      src="https://skillicons.dev/icons?i=cpp,rust,go,java,kotlin,py,ts,js,html,css,react,vue,tailwind,pytorch,qt,selenium,npm,nodejs,maven,cmake,githubactions,nginx,gcp,cloudflare,mysql,redis,bash,md,latex,idea,androidstudio,vscode,eclipse,vim,neovim,git,docker,windows,linux,debian&amp;perline=10&amp;theme=dark"
+      height="220"
+      alt="skills"
+    />
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <picture>
+    <source
+      srcset="https://github-readme-stats-fast.vercel.app/api?username=Endlad2&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;locale=ru&amp;card_width=620&amp;bg_color=00000000&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=58A6FF&amp;ring_color=58A6FF"
+      media="(prefers-color-scheme: dark)"
+    />
+    <source
+      srcset="https://github-readme-stats-fast.vercel.app/api?username=Endlad2&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;locale=ru&amp;card_width=620&amp;bg_color=00000000&amp;title_color=0969DA&amp;text_color=24292F&amp;icon_color=0969DA&amp;ring_color=0969DA"
+      media="(prefers-color-scheme: light)"
+    />
+    <img
+      src="https://github-readme-stats-fast.vercel.app/api?username=Endlad2&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;locale=ru&amp;card_width=620&amp;bg_color=00000000&amp;title_color=0969DA&amp;text_color=24292F&amp;icon_color=0969DA&amp;ring_color=0969DA"
+      width="620"
+      alt="GitHub stats"
+    />
+  </picture>
+</p>
+
+<p align="center">
+  <p align="center">
+  <img src="https://count.owenewans.org/Endlad2?theme=gelbooru" alt="visit count" />
+</p>
+</p>
+
+<p align="center">
+  <strong>Мои друзья с интересными проектами:</strong>
+  <a href="https://github.com/luminescq/">Luminescq</a>,
+  <a href="https://github.com/amurcanov/">Amurcanov</a>
+</p>
